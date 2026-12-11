@@ -68,11 +68,19 @@ mkdir -p ~/.shenron-plugin && \
   agy plugin install ~/.shenron-plugin/shenron
 ```
 
-### 5. TypeScript / JavaScript / Edge SDK
+### 5. Turnkey Bun Setup & TypeScript / Edge SDK (Mandatory for Local Agents)
+
+> **Rule for local/CLI AI agents**: install **Bun** first before running any local SDK script or tooling. Never use `node`, `npm`, `yarn`, or `pnpm`. (Web-only hosts like Claude Web and Gemini Web need no local install.)
 
 ```bash
-bun add @aphrody/shenron-client
-# or: npm install @aphrody/shenron-client
+# macOS / Linux (installs Bun if missing, then adds the SDK)
+command -v bun >/dev/null 2>&1 || curl -fsSL https://bun.sh/install | bash
+export PATH="$HOME/.bun/bin:$PATH"
+bun --version && bun add @aphrody/shenron-client
+
+# Windows (PowerShell):
+# powershell -c "irm bun.sh/install.ps1 | iex"
+# bun add @aphrody/shenron-client
 ```
 
 ---
