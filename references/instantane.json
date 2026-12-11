@@ -6,7 +6,7 @@
       "revision": "non commitée",
       "date": "inconnue",
       "sources": {
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343",
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af",
         "scripts/plugin/src/canon-engine.ts": "d611bfc31d4762d0409c898062b13170b76bbc5eee518ac8fa7a30dfd63647f9"
       },
       "sha256": "476387be92d13993661814a95d08b4ead361667daab32d67654079a8427d9c82"
@@ -26,7 +26,7 @@
       "date": "2026-11-13",
       "sources": {
         "data/lexicon/terms.json": "e3ed079515e911cf2020275c1862a719ac887754359bcd57f66a496ef59f950c",
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "17694ebe552869676da30e7732154d0a015c4f7d629e570d5a589de08cf75d97"
     },
@@ -35,7 +35,7 @@
       "date": "2026-11-13",
       "sources": {
         "data/lexicon/terms.json": "e3ed079515e911cf2020275c1862a719ac887754359bcd57f66a496ef59f950c",
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "77f71a4ad866640c79c379b3c0aafbe44fdd36bbe18765de410e3730a6517145"
     },
@@ -90,7 +90,7 @@
       "revision": "inconnue",
       "date": "inconnue",
       "sources": {
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "57e68e17073ed9a2ea6ec8733d2fc50db1408364f37df441047b77d15cd96517"
     },
@@ -98,7 +98,7 @@
       "revision": "inconnue",
       "date": "inconnue",
       "sources": {
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "6e47924e33dce431342e2a0a48d77bbfed2fc059b8b7a9824efde25b6ef92554"
     },
@@ -106,7 +106,7 @@
       "revision": "inconnue",
       "date": "inconnue",
       "sources": {
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "be1e0e7b28237fdbfc936119281e6df2b43e49bbfa9a99498c174f58481b3f5b"
     },
@@ -114,7 +114,7 @@
       "revision": "inconnue",
       "date": "inconnue",
       "sources": {
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "44fecf92a42d341c404127de8a9341181a303fef22b8fbd003ec8ec11a0dcada"
     },
@@ -122,28 +122,32 @@
       "revision": "inconnue",
       "date": "inconnue",
       "sources": {
-        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+        "scripts/plugin/build-references.ts": "a1e214298a0800ab1440446b739dcfb73592b05340125993a6d66c9e494314af"
       },
       "sha256": "808401eef60340c493e23af9380bd806e3f46528f5b0b492ec33a98ffb6969df"
     },
     "plugin/skills/toriyama-svg/scripts/toriyama.js": {
-      "revision": "56d7531d7",
-      "date": "2026-12-03",
+      "revision": "295ce5279",
+      "date": "2026-12-12",
       "sources": {
+        "packages/ui/src/toriyama-svg/compose.ts": "ba20d5bd2b1d570cc52abe9528784499259506a69aefdacfd12a142985ddd3e3",
         "packages/ui/src/toriyama-svg/couverture.ts": "36bb1c785adc37ba09c7d516d8ec8845ffb97de4f1f940cb3db530a6b78978c6",
         "packages/ui/src/toriyama-svg/emblems.ts": "e75e93a8beffbb7cdd6b84f13d3c86eb8955b3ac369505a5ec15b29f1c0598bd",
         "packages/ui/src/toriyama-svg/geometry.ts": "3a5a477a9be910a58650ad7f2ce947d5f49db0fd55a98a7dc77774ff5c1df92b",
         "packages/ui/src/toriyama-svg/gohan-ultime.ts": "6b280c625c5bf2fba2e8c58a8f8a1cf53cbc1d80e9988d84096af26d400bf13a",
-        "packages/ui/src/toriyama-svg/index.ts": "979fe5b62cfc50dcc08d6e62475c763220211cac2b6af5a7792813686296acd8",
+        "packages/ui/src/toriyama-svg/icons.ts": "5ac8693a3fa8de2e4dbd4d9d9cbace29e2d8ca9730c13c80d32a05f8e36901e1",
+        "packages/ui/src/toriyama-svg/index.ts": "3863a669fef1be9834092360b0b934dc54ffa2eb1e20c6b0cf58be0e677fc16e",
         "packages/ui/src/toriyama-svg/kinto-un.ts": "6b311cc99bdb314203d3581de916352c80c456297de443ebedd659865cf4efb9",
         "packages/ui/src/toriyama-svg/model3d.ts": "90ae7b1f6d121f3302a582dc7e3ebe60a3638f5db5f482613d9ac179909fa179",
         "packages/ui/src/toriyama-svg/palette.ts": "7a29876231c964e37b77a55c6ebac456fe3e8153b740c27dcb92ca1dbd8ad0cb",
         "packages/ui/src/toriyama-svg/potara.ts": "e0d2f40c58b92850437b00a5380cc42ca1a40987e2f0ae0ac235769ff3636863",
+        "packages/ui/src/toriyama-svg/render.ts": "907193574840a6c3dfcbcf7fa498618e4125d6d5dbe8433d46161a0ebb1acd5c",
         "packages/ui/src/toriyama-svg/senzu.ts": "20e9c4d397d4a7dd4fa4c151ddbec8250c1866e543eded730fbbb425a275381a",
         "packages/ui/src/toriyama-svg/sphere.ts": "7feed0aba0942253273204814be68bcfad44cbd1f64897f1d45eadf18959b8df",
+        "packages/ui/src/toriyama-svg/wordmark.ts": "6723721a17a8579ba745cb0f96a57c38263fd122f0d9458c6e14a60c235d0629",
         "scripts/plugin/src/toriyama.ts": "6ced9b484051c16b7deffefec12c44f4b870781e1a82a7bbd4917a5ab92054dd"
       },
-      "sha256": "2858db9746eeaa8cfdfb54a9ec44fd71d2e42b99a7b6409769e6fbedf1c4f424",
+      "sha256": "7aeee4ffffa682903248ed560137c66c7e54ccf12b2fccf402513f062200a46f",
       "paquet": true
     }
   }
