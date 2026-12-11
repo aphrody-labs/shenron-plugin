@@ -1,0 +1,150 @@
+{
+  "_genere": "Généré par scripts/plugin/build-references.ts — ne pas éditer. Registre des instantanés hors ligne du plugin.",
+  "bun": "1.4.6",
+  "sorties": {
+    "plugin/skills/dragon-ball-canon/references/doctrine.md": {
+      "revision": "non commitée",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343",
+        "scripts/plugin/src/canon-engine.ts": "d611bfc31d4762d0409c898062b13170b76bbc5eee518ac8fa7a30dfd63647f9"
+      },
+      "sha256": "476387be92d13993661814a95d08b4ead361667daab32d67654079a8427d9c82"
+    },
+    "plugin/skills/dragon-ball-canon/scripts/canon.js": {
+      "revision": "non commitée",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/src/canon-engine.ts": "d611bfc31d4762d0409c898062b13170b76bbc5eee518ac8fa7a30dfd63647f9",
+        "scripts/plugin/src/canon.ts": "f10eda999c5d220b81e3d9dcb964969dc5212bbf3470321f789776c34306920b"
+      },
+      "sha256": "44d348762a58a8bc7614656e0da1607486b75734b9a4b3121461cfb1e9851d36",
+      "paquet": true
+    },
+    "plugin/skills/dragon-ball-japonais/references/lexique-canonique.json": {
+      "revision": "6ad93e79",
+      "date": "2026-11-13",
+      "sources": {
+        "data/lexicon/terms.json": "e3ed079515e911cf2020275c1862a719ac887754359bcd57f66a496ef59f950c",
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "17694ebe552869676da30e7732154d0a015c4f7d629e570d5a589de08cf75d97"
+    },
+    "plugin/skills/dragon-ball-japonais/references/lexique-canonique.md": {
+      "revision": "6ad93e79",
+      "date": "2026-11-13",
+      "sources": {
+        "data/lexicon/terms.json": "e3ed079515e911cf2020275c1862a719ac887754359bcd57f66a496ef59f950c",
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "77f71a4ad866640c79c379b3c0aafbe44fdd36bbe18765de410e3730a6517145"
+    },
+    "plugin/skills/dragon-ball-japonais/scripts/lexique.js": {
+      "revision": "6ad93e79",
+      "date": "2026-11-13",
+      "sources": {
+        "data/lexicon/terms.json": "e3ed079515e911cf2020275c1862a719ac887754359bcd57f66a496ef59f950c",
+        "packages/lexicon/src/fold.ts": "631e52bbeb5fa9836e90299070f69271e299fbf6eeb966aa163efdda9c9f131c",
+        "packages/lexicon/src/index.ts": "f5d153755929d01195b80b3402221dce0e1733f815741393b214893758e402ed",
+        "packages/lexicon/src/lexicon.ts": "d600f7bd89a5d979027b66b43b05a69b8b862fd6fe325bb21d2810e949d5a233",
+        "packages/lexicon/src/mask.ts": "4ad41d4c3c11bd64b66108b3a8732ebc435caa49c022b1edb1713db636f55f65",
+        "packages/lexicon/src/types.ts": "b8c222a0d0d8785ee2931e6da406c1a4485b7cde8d3d5e720cf7b3fafe36be11",
+        "scripts/plugin/src/lexique.ts": "14e87e8c1db9769f2c4d4c89cb01f90b4aad896c55cc9f07fe47b24b3cb8c135"
+      },
+      "sha256": "710a521b580f56a7eb258a898a6acac37c22285dbea3e002f9bc6ae85a5fa161",
+      "paquet": true
+    },
+    "plugin/skills/dragon-ball/references/faits.json": {
+      "revision": "3b23ca81",
+      "date": "2026-11-16",
+      "sources": {
+        "apps/bot/data/manga-spin-offs-manifest.json": "3f60e80771792afc426dce8a79dc2eb28c322d8b477e8e891446f05332d71b28",
+        "apps/site/data/illustrations-lieux-objets.json": "742b9fbf223be6215658acf27d6c3592e6ec5d5fffe434e79cc4e006f75e48f2",
+        "apps/site/scripts/_technique-lexicon.ts": "6e63744996a42e6d38409005c1c683bd833710904d88454d6522ae2de695f404",
+        "apps/site/scripts/inventaires/canon-citations-fr.json": "616b0d3ea0f77c22835c557506f7989d3982bd7407a906d08ac85b329ed0c5d9",
+        "data/ja-identities-2026-09-23.json": "fb172cdcaad32808b07891f55dff50b249028e6b42059d7bb73e951c1c96cffb",
+        "packages/config/src/economy-canon.ts": "a7e66d707f8ca1730f3cd2a25ae27516eeeb46582add8859aeec9fbc7bac60cb",
+        "packages/config/src/shenron-corpus.ts": "24063bf4cf4d53f8940c6f638ed138c8d963bf3ef84beba339e54de34d55af6f",
+        "scripts/plugin/faits.ts": "c5df6edcba2d772cad769084f20c86f00ab50d21bf71def1617992c7cf995afb",
+        "scripts/plugin/src/canon-engine.ts": "d611bfc31d4762d0409c898062b13170b76bbc5eee518ac8fa7a30dfd63647f9",
+        "scripts/plugin/src/faits-sources.ts": "2a33f0d5c3cfb253a38f219ad5e2fd04483124bf798406236baa28ac26ecdc2e"
+      },
+      "sha256": "0c8b30e62f7e47788b4d447997a34b4de49d272e6344f52708682f640e351464"
+    },
+    "plugin/skills/dragon-ball/references/faits.md": {
+      "revision": "3b23ca81",
+      "date": "2026-11-16",
+      "sources": {
+        "apps/bot/data/manga-spin-offs-manifest.json": "3f60e80771792afc426dce8a79dc2eb28c322d8b477e8e891446f05332d71b28",
+        "apps/site/data/illustrations-lieux-objets.json": "742b9fbf223be6215658acf27d6c3592e6ec5d5fffe434e79cc4e006f75e48f2",
+        "apps/site/scripts/_technique-lexicon.ts": "6e63744996a42e6d38409005c1c683bd833710904d88454d6522ae2de695f404",
+        "apps/site/scripts/inventaires/canon-citations-fr.json": "616b0d3ea0f77c22835c557506f7989d3982bd7407a906d08ac85b329ed0c5d9",
+        "data/ja-identities-2026-09-23.json": "fb172cdcaad32808b07891f55dff50b249028e6b42059d7bb73e951c1c96cffb",
+        "packages/config/src/economy-canon.ts": "a7e66d707f8ca1730f3cd2a25ae27516eeeb46582add8859aeec9fbc7bac60cb",
+        "packages/config/src/shenron-corpus.ts": "24063bf4cf4d53f8940c6f638ed138c8d963bf3ef84beba339e54de34d55af6f",
+        "scripts/plugin/faits.ts": "c5df6edcba2d772cad769084f20c86f00ab50d21bf71def1617992c7cf995afb"
+      },
+      "sha256": "577b8858a20f8ab9e544ae750d3b0f8b78705372033d6207e622785d9e8a0599"
+    },
+    "plugin/skills/toriyama-svg/references/mesures/couverture-analyse-visuelle.md": {
+      "revision": "inconnue",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "57e68e17073ed9a2ea6ec8733d2fc50db1408364f37df441047b77d15cd96517"
+    },
+    "plugin/skills/toriyama-svg/references/mesures/gohan-ultime-analyse-visuelle.md": {
+      "revision": "inconnue",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "6e47924e33dce431342e2a0a48d77bbfed2fc059b8b7a9824efde25b6ef92554"
+    },
+    "plugin/skills/toriyama-svg/references/mesures/kinto-un-analyse-visuelle.md": {
+      "revision": "inconnue",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "be1e0e7b28237fdbfc936119281e6df2b43e49bbfa9a99498c174f58481b3f5b"
+    },
+    "plugin/skills/toriyama-svg/references/mesures/potara-analyse-visuelle.md": {
+      "revision": "inconnue",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "44fecf92a42d341c404127de8a9341181a303fef22b8fbd003ec8ec11a0dcada"
+    },
+    "plugin/skills/toriyama-svg/references/mesures/senzu-analyse-visuelle.md": {
+      "revision": "inconnue",
+      "date": "inconnue",
+      "sources": {
+        "scripts/plugin/build-references.ts": "5660b4ffdd6a9f803af3e9e02e63e699f9c6db077d7215e6e4d7f96c98979343"
+      },
+      "sha256": "808401eef60340c493e23af9380bd806e3f46528f5b0b492ec33a98ffb6969df"
+    },
+    "plugin/skills/toriyama-svg/scripts/toriyama.js": {
+      "revision": "56d7531d7",
+      "date": "2026-12-03",
+      "sources": {
+        "packages/ui/src/toriyama-svg/couverture.ts": "36bb1c785adc37ba09c7d516d8ec8845ffb97de4f1f940cb3db530a6b78978c6",
+        "packages/ui/src/toriyama-svg/emblems.ts": "e75e93a8beffbb7cdd6b84f13d3c86eb8955b3ac369505a5ec15b29f1c0598bd",
+        "packages/ui/src/toriyama-svg/geometry.ts": "3a5a477a9be910a58650ad7f2ce947d5f49db0fd55a98a7dc77774ff5c1df92b",
+        "packages/ui/src/toriyama-svg/gohan-ultime.ts": "6b280c625c5bf2fba2e8c58a8f8a1cf53cbc1d80e9988d84096af26d400bf13a",
+        "packages/ui/src/toriyama-svg/index.ts": "979fe5b62cfc50dcc08d6e62475c763220211cac2b6af5a7792813686296acd8",
+        "packages/ui/src/toriyama-svg/kinto-un.ts": "6b311cc99bdb314203d3581de916352c80c456297de443ebedd659865cf4efb9",
+        "packages/ui/src/toriyama-svg/model3d.ts": "90ae7b1f6d121f3302a582dc7e3ebe60a3638f5db5f482613d9ac179909fa179",
+        "packages/ui/src/toriyama-svg/palette.ts": "7a29876231c964e37b77a55c6ebac456fe3e8153b740c27dcb92ca1dbd8ad0cb",
+        "packages/ui/src/toriyama-svg/potara.ts": "e0d2f40c58b92850437b00a5380cc42ca1a40987e2f0ae0ac235769ff3636863",
+        "packages/ui/src/toriyama-svg/senzu.ts": "20e9c4d397d4a7dd4fa4c151ddbec8250c1866e543eded730fbbb425a275381a",
+        "packages/ui/src/toriyama-svg/sphere.ts": "7feed0aba0942253273204814be68bcfad44cbd1f64897f1d45eadf18959b8df",
+        "scripts/plugin/src/toriyama.ts": "6ced9b484051c16b7deffefec12c44f4b870781e1a82a7bbd4917a5ab92054dd"
+      },
+      "sha256": "2858db9746eeaa8cfdfb54a9ec44fd71d2e42b99a7b6409769e6fbedf1c4f424",
+      "paquet": true
+    }
+  }
+}

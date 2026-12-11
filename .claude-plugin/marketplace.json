@@ -1,0 +1,17 @@
+{
+  "name": "shenron",
+  "owner": {
+    "name": "aphrody-labs",
+    "email": "contact@dragonballfr.com"
+  },
+  "metadata": {
+    "description": "Official standalone Dragon Ball & Shenron (dragonballfr.com) plugin for Claude Code and Antigravity CLI."
+  },
+  "plugins": [
+    {
+      "name": "shenron",
+      "source": ".",
+      "description": "Dragon Ball universe & Shenron (dragonballfr.com) standalone plugin: sourced offline facts, canon arbiter, Japanese lexicon, databooks OCR, Toriyama SVG, public REST/OpenAPI 3.1 API, and public Streamable HTTP MCP."
+    }
+  ]
+}

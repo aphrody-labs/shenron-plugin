@@ -1,0 +1,42 @@
+name: Release Plugin Archives
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package plugin archives
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          mkdir -p /tmp/stage/shenron
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='.wrangler' \
+            --exclude='node_modules' \
+            --exclude='*.tar.gz' \
+            --exclude='*.zip' \
+            ./ /tmp/stage/shenron/
+          tar -czf "shenron-plugin-${TAG}.tar.gz" -C /tmp/stage shenron
+          (cd /tmp/stage && zip -rq "${GITHUB_WORKSPACE}/shenron-plugin-${TAG}.zip" shenron)
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "${TAG}" \
+            "shenron-plugin-${TAG}.tar.gz" \
+            "shenron-plugin-${TAG}.zip" \
+            --title "Shenron Plugin ${TAG}" \
+            --generate-notes

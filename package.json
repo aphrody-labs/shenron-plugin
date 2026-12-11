@@ -1,0 +1,12 @@
+{
+  "name": "shenron-plugin",
+  "version": "1.4.7",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Dragon Ball & Shenron (dragonballfr.com) plugin for Claude Code, Antigravity CLI, and Cloudflare Workers static distribution.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "root": ".",
+      "evidence": [
+        "references/instantane.json"
+      ]
+    }
+  ],
+  "knowledge": [
+    "GEMINI.md",
+    "README.md",
+    "agents/dbfr-ocr.md",
+    "agents/dbfr-traducteur.md",
+    "agents/dbfr-wiki.md",
+    "install/agy.md",
+    "install/setup.md",
+    "openai/README.md",
+    "openai/skills/dragon-ball-canon-openai/SKILL.md",
+    "openai/skills/dragon-ball-japonais-openai/SKILL.md",
+    "openai/skills/dragon-ball-openai/SKILL.md",
+    "references/admin-clients.md",
+    "references/execution.md",
+    "references/synchronization.md",
+    "skills/databooks-ocr/SKILL.md",
+    "skills/databooks-ocr/references/corrections.md",
+    "skills/databooks-ocr/references/lots.md",
+    "skills/dragon-ball-canon/SKILL.md",
+    "skills/dragon-ball-canon/references/doctrine.md",
+    "skills/dragon-ball-japonais/SKILL.md",
+    "skills/dragon-ball-japonais/references/lexique-canonique.md",
+    "skills/dragon-ball-japonais/references/lexique.md",
+    "skills/dragon-ball-japonais/references/outils.md",
+    "skills/dragon-ball-japonais/references/traduction.md",
+    "skills/dragon-ball/SKILL.md",
+    "skills/dragon-ball/references/api.md",
+    "skills/dragon-ball/references/faits.md",
+    "skills/dragon-ball/references/mcp-graphql.md",
+    "skills/publish-source/SKILL.md",
+    "skills/shenron-admin/SKILL.md",
+    "skills/shenron-agent-home/SKILL.md",
+    "skills/shenron-codebase/SKILL.md",
+    "skills/shenron-design/SKILL.md",
+    "skills/shenron-llm-gateway/SKILL.md",
+    "skills/shenron-system1-harvester/SKILL.md",
+    "skills/source-of-truth/SKILL.md",
+    "skills/toei-animation/SKILL.md",
+    "skills/toei-animation/references/workflow.md",
+    "skills/toriyama-svg/SKILL.md",
+    "skills/toriyama-svg/references/animation.md",
+    "skills/toriyama-svg/references/blender.md",
+    "skills/toriyama-svg/references/geometrie.md",
+    "skills/toriyama-svg/references/manga-anime-inspection.md",
+    "skills/toriyama-svg/references/mesures/couverture-analyse-visuelle.md",
+    "skills/toriyama-svg/references/mesures/gohan-ultime-analyse-visuelle.md",
+    "skills/toriyama-svg/references/mesures/kinto-un-analyse-visuelle.md",
+    "skills/toriyama-svg/references/mesures/potara-analyse-visuelle.md",
+    "skills/toriyama-svg/references/mesures/senzu-analyse-visuelle.md",
+    "skills/toriyama-svg/references/sources.md",
+    "skills/toriyama-svg/references/video.md"
+  ]
+}
