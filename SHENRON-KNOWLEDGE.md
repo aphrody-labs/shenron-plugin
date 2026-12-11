@@ -5,6 +5,7 @@
 > - Public Website: https://dragonballfr.com · TV: https://tv.dragonballfr.com
 > - Public REST API & OpenAPI 3.1: https://docs.dragonballfr.com · https://dragonballfr.com/api/openapi.json
 > - Public Streamable HTTP MCP (No Auth, CORS `*`): https://dragonballfr.com/mcp · Card: https://dragonballfr.com/.well-known/mcp.json
+> - Complete Machine-Readable JSON Export: https://github.com/aphrody-labs/shenron-plugin/releases/latest/download/dragon-ball-complete.json
 > - Open Plugin Repo: https://github.com/aphrody-labs/shenron-plugin
 > - Dev / Maintainer Plugin: https://github.com/aphrody-labs/shenron/tree/main/plugin
 
@@ -78,6 +79,346 @@ Standalone architectural reference for **dragonballfr.com** — everything an ex
 - `/ask` — Grounded Dragon Ball Q&A
 - `/sources`, `/sources/dragon-ball`, `/sources/dragon-ball/[sourceId]` — 28 official indexed sources
 - `/news`, `/leaderboard`, `/rankings`, `/tierlists`, `/stats`, `/catalog`
+
+---
+
+# Dragon Ball Universe Compendium (Verified from Shenron DB & Snapshots)
+
+Generated directly from live PostgreSQL 18 (`api.dragonballfr.com`) and Shenron's sourced embedded snapshots (`faits.json` rev `3b23ca81`, `lexique-canonique.json` rev `6ad93e79`).
+
+## Unified Canonical Timeline (Age 737 - Age 784)
+
+| Year | Canonical Event | Saga |
+| --- | --- | --- |
+| **Age 737** | Birth of Kakarotto (Son Goku) and destruction of Planet Vegeta | Bardock / Saiyans |
+| **Age 749** | Bulma meets Son Goku at Mount Paozu | Dragon Ball Hunt |
+| **Age 753** | 22nd Tenkaichi Budokai and defeat of King Piccolo | Piccolo Daimao |
+| **Age 761** | Arrival of Raditz on Earth | Saiyans |
+| **Age 762** | Battle on Namek and awakening of Super Saiyan | Namek / Frieza |
+| **Age 767** | Cell Games and Son Gohan Super Saiyan 2 | Androids / Cell |
+| **Age 774** | Awakening and defeat of Majin Buu via Genkidama | Majin Buu |
+| **Age 778** | Awakening of God of Destruction Beerus | Battle of Gods / `DBS_BEERUS` |
+| **Age 784** | 28th Tenkaichi Budokai and Goku departing with Uub | Original Manga Epilogue |
+
+## All 9 Indexed Anime Series (881 Episodes)
+
+| Code | Slug | Episodes |
+| --- | --- | ---: |
+| `DBS_BEERUS` | `dragon-ball-super-beerus` | 7 |
+| `DB_DAIMA` | `dragon-ball-daima` | 20 |
+| `DB` | `dragon-ball` | 153 |
+| `DBZ` | `dragon-ball-z` | 291 |
+| `DBZ_KAI` | `dragon-ball-z-kai` | 97 |
+| `DBZ_KAI_FINAL` | `dragon-ball-z-kai-final-chapters` | 70 |
+| `DBGT` | `dragon-ball-gt` | 64 |
+| `DBS` | `dragon-ball-super` | 131 |
+| `SDBH` | `super-dragon-ball-heroes` | 48 |
+
+## Indexed Movies, Specials & OVAs (28)
+
+- **La Légende de Shenron** — `https://tv.dragonballfr.com/movies`
+- **Le Château du démon** — `https://tv.dragonballfr.com/movies`
+- **L'Aventure mystique** — `https://tv.dragonballfr.com/movies`
+- **À la poursuite de Garlic** — `https://tv.dragonballfr.com/movies`
+- **Le Robot des glaces** — `https://tv.dragonballfr.com/movies`
+- **Le Combat fratricide** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball Z : Bardock — Le Père de Goku** — `https://tv.dragonballfr.com/movies`
+- **La Menace de Namek** — `https://tv.dragonballfr.com/movies`
+- **La Revanche de Cooler** — `https://tv.dragonballfr.com/movies`
+- **Cent mille guerriers de métal** — `https://tv.dragonballfr.com/movies`
+- **L'Offensive des cyborgs** — `https://tv.dragonballfr.com/movies`
+- **L'Histoire de Trunks** — `https://tv.dragonballfr.com/movies`
+- **Broly le super guerrier** — `https://tv.dragonballfr.com/movies`
+- **Les Mercenaires de l'espace** — `https://tv.dragonballfr.com/movies`
+- **Le Plan d'anéantissement des Saïyens** — `https://tv.dragonballfr.com/movies`
+- **Rivaux dangereux** — `https://tv.dragonballfr.com/movies`
+- **Attaque Super Warrior !** — `https://tv.dragonballfr.com/movies`
+- **Fusions** — `https://tv.dragonballfr.com/movies`
+- **L'Attaque du dragon** — `https://tv.dragonballfr.com/movies`
+- **L'Armée du Ruban Rouge** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball GT : Cent ans après** — `https://tv.dragonballfr.com/movies`
+- **Salut ! Son Gokû et ses amis sont de retour !!** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball : Le Plan d'anéantissement des Super Saïyens** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball: Episode of Bardock** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball Z: Battle of Gods** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball Z : La Résurrection de 'F'** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball Super: Broly** — `https://tv.dragonballfr.com/movies`
+- **Dragon Ball Super: Super Hero** — `https://tv.dragonballfr.com/movies`
+
+## Indexed Sagas (41)
+
+- **Saga de Pilaf**
+- **Saga Saiyan**
+- **Saga Black Star Dragon Balls**
+- **Saga Battle of Gods**
+- **Saga Daima**
+- **Super Dragon Ball Heroes**
+- **Récit de Jump Force**
+- **Dragon Ball Z: The Real 4-D at Super Tenkaichi Budokai**
+- **Saga 21e Tenkaichi Budôkai**
+- **Saga Baby**
+- **Saga Résurrection F**
+- **Saga Bardock**
+- **Saga de la Planète Prison**
+- **Saga Armée du Red Ribbon**
+- **Saga Namek**
+- **Saga Super C-17**
+- **Saga Univers 6**
+- **Saga de la Création de l’Univers**
+- **Saga Baba la Voyante**
+- **Saga Dragons Maléfiques**
+- **Saga Trunks du Futur (Black Goku)**
+- **Saga Freezer**
+- **Saga de la Nouvelle Guerre spatio-temporelle**
+- **Saga 22e Tournoi (Tenshinhan)**
+- **Saga Retour sur Terre**
+- **Saga Survie de l'Univers**
+- **Saga de la Mission Big Bang**
+- **Saga Piccolo Daimaô**
+- **Saga Cyborg**
+- **Saga Broly**
+- **Saga de la Kaïoshin du Temps**
+- **Saga 23e Tenkaichi Budôkai**
+- **Saga Cell**
+- **Saga Moro**
+- **Saga Patrouille Galactique**
+- **Saga Great Saiyaman**
+- **Saga Granolah le survivant**
+- **Saga Majin Boo**
+- **Saga Super Hero**
+- **Saga Black Freezer**
+- **Salut ! Son Gokû et ses amis sont de retour !! (OAV 2008)**
+
+## Official Power Levels (40 Sourced Records in `faits.json`)
+
+| Subject | Value | Source |
+| --- | --- | --- |
+| Fermier au fusil | 5 | Manga Ch. 195 |
+| Son Goku | 334 | Manga Ch. 199 |
+| Piccolo | 322 | Manga Ch. 199 |
+| Piccolo | 1440 | Manga Ch. 201 |
+| Son Goku | 924 | Manga Ch. 201 |
+| Son Gohan | 1307 | Manga Ch. 203 |
+| Raditz | 1500 | Daizenshuu 7 (1200 Manga) |
+| Saibaiman | 1200 | Manga Ch. 214 |
+| Krilin | 1770 | Daizenshuu 7 |
+| Yamcha | 1480 | Daizenshuu 7 |
+| Tenshinhan | 1830 | Daizenshuu 7 |
+| Chaozu | 610 | Daizenshuu 7 |
+| Piccolo | 3500 | Daizenshuu 7 |
+| Nappa | 4000 | Daizenshuu 7 |
+| Son Goku | 5000 | Manga Ch. 222 |
+| Son Goku | 8000 | Manga Ch. 224 |
+| Son Goku | 24000 | Manga Ch. 229 / Daizenshuu 7 |
+| Son Goku | 32000 | Manga Ch. 231 / Daizenshuu 7 |
+| Vegeta | 18000 | Manga Ch. 228 / Daizenshuu 7 |
+| Vegeta | 180000 | Manga Ch. 233 / Daizenshuu 7 |
+| Vegeta | 24000 | Manga Ch. 249 |
+| Kiwi | 18000 | Manga Ch. 249 |
+| Dodoria | 22000 | Daizenshuu 7 |
+| Zarbon | 23000 | Daizenshuu 7 |
+| Vegeta | 30000 | Manga Ch. 265 |
+| Guerriers Nameks | 3000 | Manga Ch. 253 |
+| Nail | 42000 | Manga Ch. 286 |
+| Son Goku | 90000 | Manga Ch. 279 / Daizenshuu 7 |
+| Son Goku | 180000 | Manga Ch. 284 |
+| Capitaine Ginyu | 120000 | Manga Ch. 284 |
+| Freezer | 530000 | Manga Ch. 286 |
+| Freezer | 1000000 | Manga Ch. 296 (plus d'un million) |
+| Piccolo | 1200000 | Daizenshuu 7 |
+| Vegeta | 2500000 | Daizenshuu 7 |
+| Son Goku | 3000000 | Daizenshuu 7 |
+| Son Goku | 30000000 | Daizenshuu 7 |
+| Son Goku | 60000000 | Daizenshuu 7 |
+| Freezer | 60000000 | Daizenshuu 7 |
+| Freezer | 120000000 | Daizenshuu 7 |
+| Son Goku | 150000000 | Daizenshuu 7 (p. 83) |
+
+## Official Techniques (29 Sourced Records in `faits.json`)
+
+| Name | Japanese / Reading | Source |
+| --- | --- | --- |
+| Kamehameha | かめはめ波 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Super Kamehameha | 超かめはめ波 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Genkidama | 元気玉 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Téléportation | 瞬間移動 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Kamehameha x10 | 10倍かめはめ波 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Kamekameha | かめかめ波 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Masenko | 魔閃光 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Kienzan | 気円斬 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Technique du loup | 狼牙風風拳 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Image rémanente | 残像拳 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Dodompa | どどん波 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Kikoho | 気功砲 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Attaque volley-ball | 排球拳 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Morsure du soleil | 太陽拳 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Canon Garric | ギャリック砲 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Recoom Eraser Gun | リクームイレイザーガン | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Recoom Kick | リクームキック | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Rayon mortel | デスビーム | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Big bang | ビッグバンアタック | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Big Bang Kamehameha | ビッグバンかめはめ波 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Néo-technique du loup | 新狼牙風風拳 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Final flash | ファイナルフラッシュ | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Makankosappo | 魔貫光殺砲 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Super Genkidama | 超元気玉 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Sokidan | 操気弾 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Échange des corps | ボディチェンジ | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Super fantômes kamikazes | スーパーゴーストカミカゼアタック | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Poing du dragon | 龍拳 | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+| Power Ball | パワーボール | Dictionnaires de techniques des databooks (deux ouvrages concordants exigés pour un chapitre) |
+
+## Official Form Multipliers (5 Sourced Records in `faits.json`)
+
+- **Oozaru (Grand Singe)**: 10 (Manga DB Chapitre 233 & Daizenshuu 7)
+- **Kaio-ken (x2 à x20)**: 2 (Manga DB Chapitres 229 & 315)
+- **Super Saiyan (SSJ1)**: 50 (Daizenshuu 7 (p. 83) & Super Exciting Guide)
+- **Super Saiyan 2 (SSJ2)**: 100 (Super Exciting Guide : Story Volume (2009))
+- **Super Saiyan 3 (SSJ3)**: 400 (Super Exciting Guide : Story Volume (2009))
+
+## Official Indexed External Sources (28)
+
+- **AniList** — https://anilist.co/
+- **Bandai Namco Dragon Ball Games (JP)** — https://db-official.net/
+- **Bandai Namco Entertainment EU** — https://en.bandainamcoent.eu/dragon-ball
+- **Dragon Ball Daima Official (EN)** — https://dragonballdaima.com/en/
+- **Dragon Ball Daima Official (JP)** — https://dragonballdaima.com/
+- **Dragon Ball Full Color (Akira Toriyama / Shueisha)** — https://dragonballfr.com/wiki/manga
+- **Dragon Ball Official Site (DE)** — https://de.dragon-ball-official.com/
+- **Dragon Ball Official Site (ES)** — https://es.dragon-ball-official.com/
+- **Dragon Ball Official Site (JP)** — https://dragon-ball-official.com/
+- **Dragon Ball Official Site EN** — https://en.dragon-ball-official.com/
+- **Dragon Ball Super (Akira Toriyama, Toyotarō / Shueisha)** — https://dragonballfr.com/wiki/manga
+- **Dragon Ball Super: Beerus Official (EN)** — https://dragonball-super.com/en/
+- **Dragon Ball Super: Beerus Official (JP)** — https://dragonball-super.com/
+- **Déclarations d'auteur — Toriyama & guides Shueisha (trad. Kanzenshuu)** — https://dragonballfr.com/wiki/canon
+- **Jikan (MyAnimeList scraper)** — https://jikan.moe/
+- **Jimaku (dépôt public de sous-titres japonais)** — https://jimaku.cc/
+- **Kanzenshuu (fan-site historique)** — https://kanzenshuu.com/
+- **Kitsu.io** — https://kitsu.io/
+- **Shueisha (corporate)** — https://www.shueisha.co.jp/
+- **Shōnen Jump+ (Shueisha)** — https://shonenjumpplus.com/
+- **Site officiel Dragon Ball FR** — https://fr.dragon-ball-official.com/
+- **Toei Animation** — https://www.toei-animation.com/catalog/dragon-ball/
+- **Toei Animation Dragon Ball (JP)** — https://www.toei-anim.co.jp/tv/dragon_s/
+- **Téléversements de l'éditeur wiki (origine non renseignée)** — https://dragonballfr.com/wiki
+- **V-Jump Shueisha (JP)** — https://vjump.shueisha.co.jp/
+- **Viz Media** — https://www.viz.com/shonenjump/chapters/dragon-ball-super
+- **dragonball-api.com** — https://dragonball-api.com/
+- **鳥山明漫画資料館 (comic.dragonballcn.com)** — https://comic.dragonballcn.com/
+
+---
+
+# Akira Toriyama & Creator Interviews Reference
+
+Verified index generated directly from Shenron's real interview catalogues (`data/catalogues/kanzenshuu-interviews.json`, `data/catalogues/japanese-interviews/`), embedded author statements (`faits.json`), and live `dragonballfr.com/wiki/interviews` & `dragonballfr.com/wiki/toriyama`.
+
+## Verified Counts
+
+- **Live Searchable Interviews (`/api/interviews/search?q=Toriyama`)**: **377** matches
+- **Indexed Kanzenshuu / Official Translation Records**: **291** total (**88** featuring Akira Toriyama)
+- **Scanned Japanese Interview Manifests**: **51** source manifests (30th Anniversary Super History Book, Daizenshuu, Chōzenshū, Shonen Jump)
+- **Embedded Primary Akira Toriyama Quotes (`faits.json` rev `3b23ca81`)**: **68** sourced statements
+- **Public Pages**: `https://dragonballfr.com/wiki/interviews` · `https://dragonballfr.com/wiki/toriyama`
+- **Live Search Endpoint**: `GET https://dragonballfr.com/api/interviews/search?q=<query>`
+
+## Selected Landmark Akira Toriyama Interviews (from Catalogue)
+
+| Date | Title | Publication | Format |
+| --- | --- | --- | --- |
+| 01 October 1980 | Akira Toriyama Interview | Monthly Starlog, 1980 #11 (pp. 86-89) | Interview |
+| 10 September 1985 (first volume; Q&A section spans volumes 1–12) | Toriyama-san’s Dragon Ball Ask-Me-Anything Corner | Dragon Ball Tankōbon, volumes 1–12 | Reader Q&A |
+| 04 May 1983 | Akira Toriyama Interview | Tetsuko’s Room | Interview |
+| 01 February 1986 | Big Creators’ Talk: Akira Toriyama x Rumiko Takahashi | TeLePAL, 1986 #3 (pp. 19-22) | Interview |
+| 1980-08-27 | Pafu , September 1980 | Mangaka Who’s Who – Akira Toriyama Pafu, September 1980 (pp. 240-241) | Q&A interview |
+| 1987-11-18 | Dragon Ball: Adventure Special (18 November 1987) | Is That So?! The Dragon Balls Dragon Ball: Adventure Special (pp. 138-140) | Q&A interview |
+| 10 January 1990 | Face-to-Face Talk: Akira Toriyama vs Osamu Akimoto | Akira Toriyama: The World (pp. 94-95) | Interview |
+| 17 January 1995 | Akira Toriyama – Exclusive Interview | Weekly Playboy, 1995 #5 (pp. 43-46) | Interview |
+| 20 June 1995 | Akira Toriyama Super Interview — 1 st Round | Dragon Ball Daizenshuu 1: Complete Illustrations (pp. 202-207) | Interview |
+| 04 August 1995 | Akira Toriyama Super Interview — 2 nd Round | Dragon Ball Daizenshuu 2: Story Guide (pp. 261-265) | Interview |
+| 04 September 1995 | Akira Toriyama Super Interview — 3 rd Round | Dragon Ball Daizenshuu 3: TV Animation Part 1 (pp. 202-207) | Interview |
+| 04 October 1995 | Akira Toriyama Super Interview — 4 th Round | Dragon Ball Daizenshuu 4: World Guide (pp. 164-169) | Interview |
+| 04 November 1995 | Akira Toriyama Super Interview — 5 th Round | Dragon Ball Daizenshuu 5: TV Animation Part 2 (pp. 206-210) | Interview |
+| 04 December 1995 | Akira Toriyama Super Interview — 6 th Round | Dragon Ball Daizenshuu 6: Movies & TV Specials (pp. 212-216) | Interview |
+| 05 February 1996 | Shenlong Times — 7 th Issue | Dragon Ball Daizenshuu 7: Dragon Ball Large Encyclopedia | Interview |
+| 21 November 1996 | Akira Toriyama Interview | WIRED Japan, January 1997 (“Issue 3.01”; pp. 62-63) | Interview |
+| 06 June 1991 | Super Anime-jin Roundtable Discussion Jump Gold Selection 5: Dragon Ball Z Anime Special Vol. II (pp. 138-140) | Super Anime-jin Roundtable Discussion Jump Gold Selection 5: Dragon Ball Z Anime Special Vol. II (pp. 138-140) | Interview |
+| 04 August 1995 | Shenlong Times — table ronde des anciens éditeurs et Toriyama, no 2 | Shenlong Times — 2 nd Issue Dragon Ball Daizenshuu 2: Story Guide Insert Pamphlet Roundtable 04 August 1995 Akira Toriyama, Kazuhiko Torishima, Yū Kondō, Fuyuto Takeda, Shingo Katori Dragon Ball (Manga), Editors, Story | Interview |
+| 1995-10-04 | Dragon Ball Daizenshuu 4: World Guide | Akira Toriyama’s Best Dragon Ball Daizenshuu 4: World Guide (pp. 38-39, 106, 108-109, 146-147) | Q&A interview |
+| 1996-02-05 | Dragon Ball Daizenshuu 7: Dragon Ball Large Encyclopedia | Secret Stories of the Dragon Ball Characters Dragon Ball Daizenshuu 7: Dragon Ball Large Encyclopedia (p. 112) | Q&A interview |
+| 03 October 2003 | Akira Toriyama × Katsuyoshi Nakatsuru | TV Anime Guide: Dragon Ball Z Son Goku Densetsu (pp. 90-102) | Interview |
+| 19 December 2003 | Akira Toriyama On the Road | Kanzenban Official Guide: Dragon Ball Landmark (pp. 146-157) | Interview |
+| 30 April 2004 | Akira Toriyama with Dragon Ball | Kanzenban Official Guide: Dragon Ball Forever (pp. 146-155) | Interview |
+| 02 July 2004 | The World’s Best Round-Table Discussion | TV Anime Guide: Dragon Ball Tenka’ichi Densetsu (pp. 80-91) | Interview |
+| 02 April 2008 | Akira Toriyama × Masakazu Katsura | Jump SQ, May 2008 (pp. 8-10, 267-269) | Interview |
+| 2003-12-19 | Kanzenban Official Guide: Dragon Ball Landmark | Surprise Project!! We Suddenly Asked Him in the Middle of Dinner! Kanzenban Official Guide: Dragon Ball Landmark (pp. 156-157) | Q&A interview |
+| 2004-04-30 | Kanzenban Official Guide: Dragon Ball Forever | We Asked Toriyama-sensei! Kanzenban Official Guide: Dragon Ball Forever (pp. 146-147, 150-154) | Q&A interview |
+| 04 March 2009 | Dragon Ball Super Exciting Guide: Story Volume | Dragon Ball Super Exciting Guide: Story Volume | Q&A interview |
+| 03 April 2009 | Dragon Ball Super Exciting Guide: Character Volume (03 April 2009) | Dragon Ball Super Exciting Guide: Character Volume | Q&A interview |
+| 14 January 2010 | Jiya “Super-Deluxe Talk” — Toriyama × Katsura | Young Jump, 2010 #07 (pp. 400-405) | Interview |
+| 05 February 2013 | We Asked Akira Toriyama! 2013 | Dragon Ball Chōzenshū 1: Story & World Guide (pp. 28-31) | Interview |
+| 21 March 2013 | Akira Toriyama Special Interview | V-Jump, May 2013 (pp. 34-35) | Interview |
+| 21 March 2013 | Akira Toriyama Special Interview | “Dragon Ball Z: Battle of Gods” Official Movie Guide (pp. 43-44) | Interview |
+| 27 March 2013 | Akira Toriyama & Masako Nozawa Special Talk | “Akira Toriyama: The World of Dragon Ball” 2013 Exhibit Display | Interview |
+| 30 March 2013 | Akira Toriyama Interview | Asahi Shimbun Digital | Interview |
+| 03 April 2013 | Akira Toriyama × Shōko Nakagawa Interview | Official “Dragon Ball Z: Battle of Gods” Website | Interview |
+| 04 April 2013 | Freeza Arc, Vol. 4: Akira Toriyama Interview / Q&A | Dragon Ball Full Color: Freeza Volume #4 (pp. 240-245) | Interview |
+| 04 April 2013 | Freeza Arc, Vol. 5: Akira Toriyama Interview / Q&A | Dragon Ball Full Color: Freeza Volume #5 (pp. 240-245) | Interview |
+| 09 May 2013 | Akira Toriyama Super Interview: Latest Edition | Dragon Ball Chōgashū: Super Art Collection (pp. 224-225) | Interview |
+| 09 May 2013 | Akira Toriyama Also Looks Back on Dragon Ball!! | Dragon Ball Chōzenshū 4: Dragon Ball Super Encyclopedia (pp. 346-349) | Interview |
+
+*(Showing 40 of 88 Toriyama records; full machine-readable index of all 291 records is included in `exports/dragon-ball-complete.json`.)*
+
+## Embedded Primary Japanese Scan Manifests (Sample)
+
+- `30th-anniversary-creator-interview-197` — [object Object]
+- `30th-anniversary-kido-148-149.full`
+- `30th-anniversary-kido-148-149`
+- `30th-anniversary-kondo-editor-interview-2-54-55`
+- `30th-anniversary-morishita-124-125` — [object Object]
+- `30th-anniversary-morishita-p124`
+- `30th-anniversary-nakatsuru-141.full`
+- `30th-anniversary-nakatsuru-141`
+- `30th-anniversary-nozawa-p128-129-visual` — [object Object]
+- `30th-anniversary-nozawa-p128`
+- `30th-anniversary-nozawa-p129-visual` — [object Object]
+- `30th-anniversary-takeda-editor-interview-3-70-71`
+- `30th-anniversary-torishima-editor-interview-1-38-40`
+- `30th-anniversary-toriyama-interview-body`
+- `30th-anniversary-yamamuro-140.full`
+- `30th-anniversary-yamamuro-140`
+- `animage-nozawa-mini-interview-1989-p46` — [object Object]
+- `cho-gashuu-toriyama-interviews-p222-225`
+- `daizenshuu-1-historical-editors-roundtable-1`
+- `daizenshuu-1-jackie-chan-i-love-dragon-ball-p7`
+
+## Primary Author Statements (`faits.json`)
+
+- **`tome-01-son-goku-and-friends`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 1): The setting of Dragon Ball has a sort of Chinese feel to it, but it’s not necessarily limited to China. For the time period, as well, exactly when it takes place is indeterminate. 
+- **`tome-02-a-critical-moment-for-the-dragon-balls`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 2): Happy New Year. …Which means that I, who made my debut in comics at my 23rd New Year’s, have now come to my 30th. I’ve thoroughly managed to become a “real” cartoonist. Anyhow, thi
+- **`tome-03-the-tenka-ichi-budokai-begins`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 3): One night about half a year ago, I took in a stray cat. It was a rainy night, so I took pity on it and figured that I would at least let it stay in the house until the rain let up.
+- **`tome-04-the-grand-finals`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 4): These days, I’ve been slacking off on exercise, always doing lazy things like using the car or motorbike even on outings right in the neighborhood. As a result, my stomach has star
+- **`tome-05-the-terror-of-muscle-tower`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 5): I’ve mentioned this lots of times already, but I really don’t like the cold. When you turn on the heat, your head goes into a daze, and when you turn it off, your hands get numb an
+- **`tome-06-bulma-s-big-blunder`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 6): These days, the neighborhood where I live has been getting pretty busy, with new shops and roads being built. It’s quite convenient, but I don’t get to see weasels, pheasants, or b
+- **`tome-07-general-blue-s-pursuit`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 7): Just recently, my child was born. It’s a boy. At last, even I have become a father. I do think it’s too bad that my wife and I can’t just go off and have fun on a whim as easily as
+- **`tome-08-son-goku-s-assault`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 8): On days when I do inking, I get up around noon, eat, and then from 1 p.m., I begin inking with my assistant Matsuyama-kun; from 7 to 8, I eat dinner, walk my dog, and feed my bird;
+- **`tome-09-when-worried-see-uranai-baba`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 9): My son has now reached the age of five months, and every day, he’s brimming over with energy. However, his elder, my cat (Koge), is not taking it well. She has a rival now. Before 
+- **`tome-10-the-twenty-second-tenka-ichi-budokai`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 10): There’s practically nothing good about being nearsighted. When you go swimming at the pool or the beach, you can’t see any of the gals in their bathing suits! It often happens that
+- **`tome-11-the-world-s-greatest-super-battle`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 11): This is the first time I’ve put up my photo in this section of a volume. This is me with my son, Sasuke. In putting up a picture of my son like this, it is of course true that I’m 
+- **`tome-12-the-terror-of-demon-king-piccolo`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 12): This is our family cat, “Koge”. You probably can’t tell what’s what since she’s jet-black, but anyway, it’s Koge. We took her in one night three years ago as a kitten, and she’s re
+- **`tome-13-son-goku-s-counterattack`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 13): This is our family dog, Matryoshka. We took her name from the traditional Russian dolls. It’s a pain to call her “Matryoshka” all the time, though, so her nickname is “Mato”. Being
+- **`tome-14-even-more-action`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 14): I can almost never go out to the movies anymore. There’s the fact that I’m busy, and also that my wife has to take care of our son, and can’t really go out without a care in the wo
+- **`tome-15-rivals-standing-their-ground`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 15): I’m running too low on material, be it illustrations or photos, to put in this space, so I’ve finally been forced to pull out a picture of myself from when I was a kid. Around then
+- **`tome-16-the-dragon-and-tiger-mutually-strike`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 16): Ta-daa! Would you believe it? I managed to get a whole 20-day vacation!! Awesome! Hey-hey!! And so forth. But just as I was getting carried away in my high spirits, I was laid up w
+- **`tome-17-an-unprecedented-terror`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 17): In my case, apart from when Assistant-kun is here, I almost always work seated under the kotatsu in a room with a TV. It’s partly because I just can’t seem to get comfortable with 
+- **`tome-18-son-gohan-and-demon-king-piccolo`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 18): I’ve said this many times before, but anyway, I don’t like the cold, and I really hate winter, so much so that I’d like to hibernate like a bear. I often get invited to go skiing a
+- **`tome-19-hurry-son-goku`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 19): I, probably just like all of you, love Disneyland. (Though I’ve only been able to go about six times…) More than anything, it’s because you can feel how professional it is, down to
+- **`tome-20-a-fateful-super-decisive-battle`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 20): I have this habit where, if I want something, I’ll keep drawing it until I either get it or lose interest. When I was a kid, I wanted a horse, so every day I drew nothing but horse
+- **`tome-21-go-for-it-the-planet-namek`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 21): Aaaugh…! The thing I feared most happened again. The cavity that I’d left alone because I hate going to the dentist started to hurt. It was the day of the deadline for my manuscrip
+- **`tome-22-the-namekian-resistance`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 22): Following on from the toothache, one of three lumps of fat on my left buttock became swollen and painful. It was right at the spot that bears the most weight when I sit, so I went 
+- **`tome-23-the-terrible-ginyu-special-squad`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 23): I am relatively confident about my body’s hardiness, and I hardly ever even get stiff shoulders, but recently, my right arm has started to get stiff, and it’s finally gotten to the
+- **`tome-24-goku-or-ginyu`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 24): At the end of October, I had the honor of becoming a father of two. This time, it’s a girl. Mother and daughter are both in good health, so I am very happy. When her big brother wa
+- **`tome-25-freeza-s-super-transformation`** (Introductions des tankōbon par Akira Toriyama (trad. Kanzenshuu) — introduction du tome 25): I like movies. When I was but a lad, I went to the movies at a pace of about four a week. Even when I was a primary-schooler, I’d often bring a boxed lunch with me, pedaling away o
 
 ---
 
