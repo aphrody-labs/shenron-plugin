@@ -1,7 +1,8 @@
 {
   "mcpServers": {
     "shenron": {
-      "serverUrl": "https://dragonballfr.com/mcp"
+      "type": "http",
+      "url": "https://dragonballfr.com/mcp"
     }
   }
 }

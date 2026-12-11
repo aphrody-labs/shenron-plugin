@@ -1,12 +1,12 @@
 {
   "name": "shenron",
   "version": "1.4.7",
-  "description": "Dragon Ball universe & Shenron (dragonballfr.com) standalone plugin: sourced offline facts, canon arbiter, Japanese lexicon, databooks OCR, Toriyama SVG, public REST/OpenAPI 3.1 API, and public Streamable HTTP MCP.",
+  "description": "Open zero-dependency Dragon Ball & dragonballfr.com plugin for Claude Web, Claude Desktop, Claude Code, Gemini Web, Cursor, Codex, and Antigravity CLI — sourced offline facts, canon doctrine, 772-term Japanese lexicon, public REST API, and public Streamable HTTP MCP (https://dragonballfr.com/mcp).",
   "author": {
-    "name": "aphrody-dev",
-    "email": "contact@aphrody.com"
+    "name": "aphrody-labs",
+    "email": "contact@dragonballfr.com"
   },
-  "homepage": "https://dragonballfr.com/api/public/plugin",
+  "homepage": "https://docs.dragonballfr.com",
   "repository": "https://github.com/aphrody-labs/shenron-plugin",
   "license": "Apache-2.0",
   "skills": "./skills/",
