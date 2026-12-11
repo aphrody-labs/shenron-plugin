@@ -154,7 +154,7 @@ Backed by **PostgreSQL 18 (`pgvector`) + Redis 8** on `api.dragonballfr.com` and
 
 ## Public REST API & SDK
 
-Docs: **[docs.dragonballfr.com](https://docs.dragonballfr.com)** · OpenAPI 3.1: **[dragonballfr.com/api/openapi.json](https://dragonballfr.com/api/openapi.json)**
+Docs: **[docs.dragonballfr.com](https://docs.dragonballfr.com)** · OpenAPI 3.1: **[dragonballfr.com/api/openapi.json](https://dragonballfr.com/api/openapi.json)** · Public DB Catalog: **[dragonballfr.com/api/catalog/db](https://dragonballfr.com/api/catalog/db)** · Protocols: **[api.dragonballfr.com/api/v1/protocols](https://api.dragonballfr.com/api/v1/protocols)** · TV Gallery: **[tv.dragonballfr.com/gallery](https://tv.dragonballfr.com/gallery)**
 
 ```ts
 import { createShenronClient } from "@aphrody/shenron-client";
@@ -164,7 +164,15 @@ const goku = await client.wiki.get("characters", "son-goku");
 const canon = await client.canon.check("Broly");
 ```
 
-See [`references/api-rest.md`](references/api-rest.md), [`references/client-sdk.md`](references/client-sdk.md), and [`references/architecture-site.md`](references/architecture-site.md).
+Cross-platform CLI (Windows / macOS / Linux — zero `curl` required):
+
+```bash
+bunx @aphrody-labs/shenron-client health
+bunx @aphrody-labs/shenron-client context character son-goku
+bunx @aphrody-labs/shenron-client compose character son-goku --layout sheet --embed --out goku-sheet.svg
+```
+
+See [`references/api-rest.md`](references/api-rest.md), [`references/cdn-media.md`](references/cdn-media.md), [`references/client-sdk.md`](references/client-sdk.md), and [`references/architecture-site.md`](references/architecture-site.md).
 
 ---
 
